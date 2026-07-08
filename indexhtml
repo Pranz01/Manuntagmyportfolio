@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pranzen S. Manuntag | Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+header h3{
+    color:#38bdf8;
+    font-weight:normal;
+    margin-bottom:20px;
+}
+
+header p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+}
+
+/* Sections */
+
+section{
+    width:90%;
+    max-width:1000px;
+    background:white;
+    margin:35px auto;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+section h2{
+    color:#0f172a;
+    margin-bottom:20px;
+    border-left:5px solid #38bdf8;
+    padding-left:12px;
+}
+
+section p{
+    line-height:1.8;
+}
+
+/* Skills */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skills span{
+    background:#2563eb;
+    color:white;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+/* Projects */
+
+.project{
+    background:#eef4ff;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.project h3{
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+/* Hobbies */
+
+.hobbies{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hobbies span{
+    background:#38bdf8;
+    color:white;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+/* Contact */
+
+.contact p{
+    margin:12px 0;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Pranzen S. Manuntag</h1>
+
+<h3>2nd Year Computer Engineering Student | Aspiring Software Engineer</h3>
+
+<p>
+Passionate about programming, web development, and creating solutions through technology.
+Currently learning HTML, CSS, Python, and Django while continuously improving my skills in software development.
+</p>
+
+</header>
+
+<!-- ABOUT -->
+
+<section>
+
+<h2>About Me</h2>
+
+<p>
+Hello! I'm <strong>Pranzen S. Manuntag</strong>, a second-year Bachelor of Science in Computer Engineering student at Holy Angel University. I enjoy building websites, learning new programming technologies, and challenging myself with hands-on projects. My current focus is improving my web development skills using HTML, CSS, Python, and Django as I work toward becoming a professional software engineer.
+</p>
+
+<br>
+
+<p>
+Outside academics, I enjoy going to the gym, playing online games, listening to music, and exploring new technologies. I believe that consistency, discipline, and continuous learning are the keys to becoming successful in the tech industry.
+</p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section>
+
+<h2>Education</h2>
+
+<p>
+
+<strong>Holy Angel University</strong><br><br>
+
+Bachelor of Science in Computer Engineering<br>
+
+Second Year Student
+
+</p>
+
+</section>
+
+<!-- OBJECTIVE -->
+
+<section>
+
+<h2>Career Objective</h2>
+
+<p>
+
+My goal is to become a skilled Software Engineer capable of developing innovative, user-friendly, and efficient applications. I aspire to continuously improve my technical knowledge while gaining experience in both front-end and back-end development.
+
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section>
+
+<h2>Technical Skills</h2>
+
+<div class="skills">
+
+<span>HTML</span>
+
+<span>CSS</span>
+
+<span>Python</span>
+
+<span>Django</span>
+
+<span>C++</span>
+
+<span>Git & GitHub</span>
+
+<span>Visual Studio Code</span>
+
+<span>Microsoft Office</span>
+
+<span>Problem Solving</span>
+
+<span>Teamwork</span>
+
+<span>Communication</span>
+
+<span>Critical Thinking</span>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section>
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Personal Portfolio Website</h3>
+
+<p>
+Designed and developed my first responsive portfolio website using HTML and CSS to showcase my skills, education, and future projects.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Django Portfolio (In Progress)</h3>
+
+<p>
+Currently building a dynamic portfolio website using Django to strengthen my backend development skills and learn full-stack web development.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Programming Activities</h3>
+
+<p>
+Completed various programming exercises and laboratory activities involving C++, Python, and web development while studying Computer Engineering.
+</p>
+
+</div>
+
+</section>
+
+<!-- HOBBIES -->
+
+<section>
+
+<h2>Hobbies & Interests</h2>
+
+<div class="hobbies">
+
+<span>🏋️ Gym</span>
+
+<span>💻 Coding</span>
+
+<span>🌐 Web Development</span>
+
+<span>🎮 Online Games</span>
+
+<span>🎵 Music</span>
+
+<span>📚 Learning New Technologies</span>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<h2>Contact Information</h2>
+
+<p><strong>Name:</strong> Pranzen S. Manuntag</p>
+
+<p><strong>School:</strong> Holy Angel University</p>
+
+<p><strong>Course:</strong> Bachelor of Science in Computer Engineering</p>
+
+<p><strong>Location:</strong> Pampanga, Philippines</p>
+
+<p><strong>Email:</strong> your-email@example.com</p>
+
+<p><strong>GitHub:</strong> github.com/yourusername</p>
+
+</section>
+
+<footer>
+
+<p>&copy; 2026 Pranzen S. Manuntag | All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
